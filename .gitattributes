@@ -1,0 +1,2 @@
+# LF everywhere — in the repo and in the working tree, overriding core.autocrlf.
+* text=auto eol=lf

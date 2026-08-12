@@ -1,0 +1,17 @@
+# Ingested corpus and cloned repos — both regenerate from scratch
+data/
+repos/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Machine-local Claude Code permission grants
+.claude/settings.local.json
+
+# Secrets
+.env
